@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>سيفدا بركر</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="hero">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+      <img
+        class="restaurant-logo"
+        src="images/logo.png"
+        alt="لوكو المطعم"
+      >
+
+      <h1>سيفدا بركر</h1>
+
+      <p>
+        ألذ الوجبات، طعم مميز وجودة عالية
+      </p>
+
+    </div>
+  </header>
+
+  <main class="page-layout">
+
+    <section class="menu-area">
+
+      <div class="categories" id="categories">
+        <!-- الأقسام تظهر هنا تلقائيًا -->
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <!-- المنتجات تظهر هنا تلقائيًا -->
+      </div>
+
+    </section>
+
+    <aside class="cart-box">
+
+      <div class="cart-title">
+        <h2>سلة الطلب</h2>
+        <span id="cartCount">0</span>
+      </div>
+
+      <div class="cart-items" id="cartItems">
+        <p class="empty-cart">
+          السلة فارغة حاليًا
+        </p>
+      </div>
+
+      <div class="cart-summary">
+
+        <div class="total-row">
+          <span>مجموع الطلب</span>
+
+          <strong id="totalPrice">
+            0 د.ع
+          </strong>
+        </div>
+
+        <button class="order-btn" id="orderBtn">
+          إرسال الطلب
+        </button>
+
+        <button class="clear-btn" id="clearCartBtn">
+          تفريغ السلة
+        </button>
+
+      </div>
+
+    </aside>
+
+  </main>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
