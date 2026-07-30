@@ -456,20 +456,21 @@ button {
     border-radius: 18px;
   }
 
-  .product-card img {
-    width: 120px;
-    height: 100%;
+ .product-card img {
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+    background: #0b0b0b;
+    align-self: center;
+}
+
+ .product-card {
+    display: grid;
+    grid-template-columns: 140px 1fr;
     min-height: 150px;
-    object-fit: cover;
-  }
-
-  .product-info {
-    padding: 14px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-  }
-
+    overflow: hidden;
+    border-radius: 18px;
+}
   .product-info h3 {
     font-size: 22px;
     margin: 0 0 8px;
