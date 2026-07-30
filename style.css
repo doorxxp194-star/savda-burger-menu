@@ -457,19 +457,14 @@ button {
   }
 
  .product-card img {
-    width: 140px;
-    height: 140px;
+    width: 120px;
+    height: 120px;
     object-fit: contain;
     background: #0b0b0b;
     align-self: center;
 }
 
- .product-card {
-    display: grid;
-    grid-template-columns: 140px 1fr;
-    min-height: 150px;
-    overflow: hidden;
-    border-radius: 18px;
+ 
 }
   .product-info h3 {
     font-size: 22px;
