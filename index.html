@@ -3,87 +3,91 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>سيفدا بركر</title>
-
+  <meta name="theme-color" content="#101010">
+  <title>سيڤدا برگر</title>
   <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-  <header class="hero">
-    <div class="hero-overlay"></div>
-
-    <div class="hero-content">
-
-      <img
-        class="restaurant-logo"
-        src="images/logo.png"
-        alt="لوكو المطعم"
-      >
-
-      <h1>سيفدا بركر</h1>
-
-      <p>
-        ألذ الوجبات، طعم مميز وجودة عالية
-      </p>
-
+  <header class="topbar">
+    <div class="brand">
+      <img src="images/logo.png" alt="لوكو سيڤدا برگر" class="brand-logo">
+      <div>
+        <h1>سيڤدا برگر</h1>
+        <p>بركر • سندويتشات • صاج • هوت دوغ</p>
+      </div>
     </div>
+
+    <button class="desktop-cart-btn" id="desktopCartBtn" type="button">
+      🛒 السلة
+      <span id="desktopCartCount">0</span>
+    </button>
   </header>
 
-  <main class="page-layout">
-
-    <section class="menu-area">
-
-      <div class="categories" id="categories">
-        <!-- الأقسام تظهر هنا تلقائيًا -->
+  <main class="page">
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span>طازج يوميًا</span>
+        <h2>اختار وجبتك بسهولة</h2>
+        <p>حدد الكمية، أضف للسلة، وراجع طلبك من زر السلة.</p>
       </div>
-
-      <div class="products-grid" id="productsGrid">
-        <!-- المنتجات تظهر هنا تلقائيًا -->
-      </div>
-
     </section>
 
-    <aside class="cart-box">
+    <section class="categories-section">
+      <h2>الأقسام</h2>
+      <div class="categories" id="categories"></div>
+    </section>
 
-      <div class="cart-title">
-        <h2>سلة الطلب</h2>
-        <span id="cartCount">0</span>
+    <section class="menu-section">
+      <div class="section-heading">
+        <h2 id="categoryTitle">كل الأصناف</h2>
+        <span id="productsCount"></span>
       </div>
 
-      <div class="cart-items" id="cartItems">
-        <p class="empty-cart">
-          السلة فارغة حاليًا
-        </p>
-      </div>
-
-      <div class="cart-summary">
-
-        <div class="total-row">
-          <span>مجموع الطلب</span>
-
-          <strong id="totalPrice">
-            0 د.ع
-          </strong>
-        </div>
-
-        <button class="order-btn" id="orderBtn">
-          إرسال الطلب
-        </button>
-
-        <button class="clear-btn" id="clearCartBtn">
-          تفريغ السلة
-        </button>
-
-      </div>
-
-    </aside>
-
+      <div class="products-list" id="productsGrid"></div>
+    </section>
   </main>
+
+  <button class="mobile-cart-btn" id="mobileCartBtn" type="button">
+    <span>🛒 عرض السلة</span>
+    <span id="mobileCartTotal">0 د.ع</span>
+    <b id="mobileCartCount">0</b>
+  </button>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-header">
+      <div>
+        <h2>سلة الطلب</h2>
+        <p>راجع الكمية والمجموع</p>
+      </div>
+
+      <button id="closeCartBtn" type="button">✕</button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-footer">
+      <div>
+        <span>عدد القطع</span>
+        <strong id="cartItemsCount">0</strong>
+      </div>
+
+      <div class="total-row">
+        <span>المجموع</span>
+        <strong id="totalPrice">0 د.ع</strong>
+      </div>
+
+      <button class="order-btn" id="orderBtn" type="button">إتمام الطلب</button>
+      <button class="clear-btn" id="clearCartBtn" type="button">تفريغ السلة</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
 
   <script src="products.js"></script>
   <script src="script.js"></script>
-
 </body>
 </html>

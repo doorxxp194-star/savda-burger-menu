@@ -1,0 +1,1 @@
+استبدل فقط index.html و style.css و script.js. لا تحذف products.js ولا مجلد images.
